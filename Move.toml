@@ -1,0 +1,16 @@
+[package]
+name = "Remote-Patient-Education"
+version = "1.0.0"
+authors = []
+
+[addresses]
+MyModule= "0x51fa381b96702fbc09682cb800fdfc58aae15b2fa751023c32e2281538412bd7"
+
+[dev-addresses]
+
+[dependencies.AptosFramework]
+git = "https://github.com/aptos-labs/aptos-framework.git"
+rev = "mainnet"
+subdir = "aptos-framework"
+
+[dev-dependencies]
